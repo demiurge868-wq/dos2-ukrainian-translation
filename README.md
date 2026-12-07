@@ -6,8 +6,7 @@ Divinity: Original Sin 2 тепер по-справжньому українсь
 
 ## Завантаження
 
-Завантажте файл **`UkrainianTranslation.pak`** зі сторінки останнього релізу:
-**[Releases → Latest](../../releases/latest)**
+Завантажте файл **[UkrainianTranslation.pak](../../raw/main/UkrainianTranslation.pak)** (натисніть на посилання – завантаження почнеться одразу).
 
 Той самий переклад є і в Майстерні Steam – шукайте «Українізатор Divinity: Original Sin 2». Ставте **одну** з версій: або з Майстерні, або цей файл, але не обидві разом.
 
